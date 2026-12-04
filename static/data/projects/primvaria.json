@@ -1,0 +1,32 @@
+{
+	"name": "Primvaria",
+	"tagline": "Physics-ready variability for Physical AI, in OpenUSD",
+	"description": "**Primvaria** generates simulation assets for the objects robots find hardest to handle: grains, cloth, cables and small parts. It writes them as OpenUSD files with their physics included (UsdPhysics).\n\nEvery asset is a **different instance**, drawn from published tolerances or measured ranges, never a single nominal model. A screw's thread fit, a cable's stiffness, a cloth's weave and a grain's shape all vary from one file to the next, and the values drawn ship with the file.\n\n**Four generators, one interface**\n\n- **Granulaire**: granular materials (gravel, sand, pellets, beads) as piles of distinct grains\n- **Maillage**: cloth and textiles, from woven fabrics to knits\n- **Filaire**: cables with their plugs, from USB-C and HDMI to M12 and coiled cords, and the receptacles they fit\n- **Quincaillerie**: ISO fasteners (screws, bolts, nuts, washers), dowel pins in reamed blocks, battery cells and their holders\n\n**Why use it**\n\n- **Varied by design**: each aspect has its own distribution and seed, and every draw is recorded as ground truth\n- **Measured**: each output is measured after generation, and the results ship with it\n- **Tested**: every preset passes physical checks in MuJoCo, Newton and Blender (drops, insertions, screwing a nut on a thread), and what is untested is stated\n- **SimReady output (optional)**: with `--simready`, each rigid asset is also written in the layout of NVIDIA's SimReady Robotics-Prop profile (one folder per asset, thumbnail, metadata), ready for Isaac Sim\n- **Open and light**: pure OpenUSD with engine layers on top, runs on CPU, MIT licensed\n\n**Try it**\n\n    pip install primvaria\n    primvaria filaire generate --preset usb_c --seed 1 --out out/\n\nOr open the Colab notebook from [primvaria.com](https://primvaria.com), no install needed.",
+	"tags": [
+		"digital-twin",
+		"engineering",
+		"materials",
+		"mujoco",
+		"physics",
+		"robotics",
+		"simulation",
+		"uncertainty quantification",
+		"openusd",
+		"procedural-generation",
+		"domain-randomization",
+		"synthetic-data",
+		"simulation-assets",
+		"newton",
+		"blender",
+		"simready",
+		"isaac-sim"
+	],
+	"github": "https://github.com/drscaon/primvaria",
+	"docs": "https://github.com/drscaon/primvaria#readme",
+	"pypi": "https://pypi.org/project/primvaria/",
+	"homepage": "https://primvaria.com/",
+	"example": "https://colab.research.google.com/github/drscaon/primvaria/blob/main/notebooks/try_primvaria.ipynb",
+	"id": "primvaria",
+	"logo": "https://primvaria.com/logo.png",
+	"submittedBy": "drscaon"
+}
