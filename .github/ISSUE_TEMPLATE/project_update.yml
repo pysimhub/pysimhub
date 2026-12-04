@@ -44,6 +44,7 @@ body:
         - nucleide
         - openmc
         - pathsim
+        - primvaria
         - pybuildingenergy
         - pydiffsol
         - pyharm
@@ -107,6 +108,7 @@ body:
       description: Only check if you want to replace the current tags. Leave all unchecked to keep current tags.
       options:
         - label: "atoms"
+        - label: "blender"
         - label: "block-diagram"
         - label: "calibration"
         - label: "catalysis"
@@ -120,6 +122,7 @@ body:
         - label: "density-functional theory"
         - label: "des"
         - label: "digital-twin"
+        - label: "domain-randomization"
         - label: "dynamic-systems"
         - label: "electromagnetic"
         - label: "emulation"
@@ -131,6 +134,7 @@ body:
         - label: "homogenization"
         - label: "hydrogen"
         - label: "inverse-kinematics"
+        - label: "isaac-sim"
         - label: "materials"
         - label: "microwave"
         - label: "mlip"
@@ -138,19 +142,25 @@ body:
         - label: "mujoco"
         - label: "network"
         - label: "neuroscience"
+        - label: "newton"
         - label: "nonlinear"
+        - label: "openusd"
         - label: "pedestrian dynamics"
         - label: "physics"
         - label: "powerplant"
+        - label: "procedural-generation"
         - label: "quaternions"
         - label: "radio-frequency"
         - label: "refrigeration"
         - label: "rf"
         - label: "robotics"
         - label: "sensitivity analysis"
+        - label: "simready"
         - label: "simulation"
+        - label: "simulation-assets"
         - label: "snn"
         - label: "spiking neural network"
+        - label: "synthetic-data"
         - label: "system-modeling"
         - label: "thermodynamics"
         - label: "transient"

@@ -45,6 +45,7 @@ body:
         - nucleide
         - openmc
         - pathsim
+        - primvaria
         - pybuildingenergy
         - pydiffsol
         - pyharm

@@ -27,6 +27,6 @@
 	"homepage": "https://primvaria.com/",
 	"example": "https://colab.research.google.com/github/drscaon/primvaria/blob/main/notebooks/try_primvaria.ipynb",
 	"id": "primvaria",
-	"logo": "https://primvaria.com/logo.png",
+	"logo": "/logos/primvaria.png",
 	"submittedBy": "drscaon"
 }
