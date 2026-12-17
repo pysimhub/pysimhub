@@ -1,0 +1,23 @@
+{
+	"name": "pyCaRM",
+	"tagline": "Transient simulation of borehole heat exchangers for ground source heat pumps",
+	"description": "pyCaRM (CApacity Resistance Model) is a Python library for the dynamic simulation of borehole heat exchanger (BHE) systems. It models the transient thermal response of the borehole and surrounding ground with a thermal resistance–capacitance network, making it suitable for hourly or sub-hourly analyses over multiple years.\n\n**Main features**\n- Single U-tube, double U-tube, coaxial and helical heat exchangers\n- Single boreholes and multi-borehole fields, with parallel or series connection\n- Thermal interference between boreholes computed with the analytical Finite Line Source (FLS) model\n- Ground stratification and surface boundary conditions (solar radiation, sky radiation, convection)\n- Heat flux mode: drive the simulation from the heat pump-side thermal load, accounting for COP/EER",
+	"tags": [
+		"engineering",
+		"heating",
+		"simulation",
+		"thermodynamics",
+		"transient",
+		"geothermal",
+		"heat-transfer",
+		"ground-source-heat-pump",
+		"borehole-heat-exchanger"
+	],
+	"github": "https://github.com/BETALAB-team/pyCaRM",
+	"docs": "https://pycarm.readthedocs.io/",
+	"pypi": "https://pypi.org/project/pyCaRM-BHE/",
+	"example": "https://pycarm.readthedocs.io/en/latest/quickstart.html",
+	"id": "pycarm",
+	"logo": "https://github.com/user-attachments/assets/7e7a6e9e-bf30-48c6-839a-1dfa3f2ef707",
+	"submittedBy": "alessiotollin99"
+}
