@@ -46,6 +46,7 @@ body:
         - pathsim
         - primvaria
         - pybuildingenergy
+        - pycarm
         - pydiffsol
         - pyharm
         - pymunk
@@ -110,6 +111,7 @@ body:
         - label: "atoms"
         - label: "blender"
         - label: "block-diagram"
+        - label: "borehole-heat-exchanger"
         - label: "calibration"
         - label: "catalysis"
         - label: "chemical reaction networks"
@@ -130,6 +132,9 @@ body:
         - label: "evacuation"
         - label: "finite-element"
         - label: "fusion"
+        - label: "geothermal"
+        - label: "ground-source-heat-pump"
+        - label: "heat-transfer"
         - label: "heating"
         - label: "homogenization"
         - label: "hydrogen"
