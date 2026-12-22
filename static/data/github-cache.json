@@ -8,40 +8,40 @@
 		"avatarUrl": "https://github.com/PineTreeLabs.png?size=128",
 		"lastRelease": null,
 		"releaseVersion": null,
-		"fetchedAt": "2026-12-21T14:38:38.744Z"
+		"fetchedAt": "2026-12-22T13:42:40.034Z"
 	},
 	"autoemulate": {
 		"stars": 126,
 		"forks": 48,
-		"lastUpdate": "2026-12-20T23:05:53Z",
+		"lastUpdate": "2026-12-21T23:04:41Z",
 		"description": "Emulate simulations easily",
 		"license": "MIT",
 		"avatarUrl": "https://github.com/alan-turing-institute.png?size=128",
 		"lastRelease": "2026-07-07T09:25:05Z",
 		"releaseVersion": "v2.1.2",
-		"fetchedAt": "2026-12-21T14:38:39.447Z"
+		"fetchedAt": "2026-12-22T13:42:40.822Z"
 	},
 	"bdsim": {
 		"stars": 289,
-		"forks": 52,
+		"forks": 51,
 		"lastUpdate": "2026-12-17T10:06:51Z",
 		"description": "Simulate dynamic systems expressed in block diagram form using Python",
 		"license": "MIT",
 		"avatarUrl": "https://github.com/petercorke.png?size=128",
 		"lastRelease": "2026-12-17T10:06:52Z",
 		"releaseVersion": "v1.6.0",
-		"fetchedAt": "2026-12-21T14:38:40.241Z"
+		"fetchedAt": "2026-12-22T13:42:41.621Z"
 	},
 	"brian2": {
-		"stars": 1274,
-		"forks": 331,
-		"lastUpdate": "2026-12-18T19:52:38Z",
+		"stars": 1275,
+		"forks": 332,
+		"lastUpdate": "2026-12-21T14:58:02Z",
 		"description": "Brian is a free, open source simulator for spiking neural networks. ",
 		"license": "NOASSERTION",
 		"avatarUrl": "https://github.com/brian-team.png?size=128",
 		"lastRelease": null,
 		"releaseVersion": null,
-		"fetchedAt": "2026-12-21T14:38:40.672Z"
+		"fetchedAt": "2026-12-22T13:42:42.031Z"
 	},
 	"cosapp": {
 		"stars": 18,
@@ -52,7 +52,7 @@
 		"avatarUrl": "https://gitlab.com/uploads/-/system/project/avatar/19967329/cosapp_web.png?v=1797596628",
 		"lastRelease": "2026-12-16T16:23:27.523Z",
 		"releaseVersion": "v1.8.1",
-		"fetchedAt": "2026-12-21T14:38:41.414Z"
+		"fetchedAt": "2026-12-22T13:42:42.850Z"
 	},
 	"emerge": {
 		"stars": 329,
@@ -63,18 +63,18 @@
 		"avatarUrl": "https://github.com/FennisRobert.png?size=128",
 		"lastRelease": "2026-11-04T15:42:47Z",
 		"releaseVersion": "v3.0.0",
-		"fetchedAt": "2026-12-21T14:38:41.810Z"
+		"fetchedAt": "2026-12-22T13:42:43.305Z"
 	},
 	"fenicsx": {
-		"stars": 1289,
-		"forks": 268,
-		"lastUpdate": "2026-12-21T13:24:46Z",
+		"stars": 1290,
+		"forks": 269,
+		"lastUpdate": "2026-12-22T11:46:25Z",
 		"description": "Next generation FEniCS problem solving environment for solving finite element problems",
 		"license": "LGPL-3.0",
 		"avatarUrl": "https://github.com/FEniCS.png?size=128",
 		"lastRelease": "2026-12-11T15:46:00Z",
 		"releaseVersion": "v0.12.0",
-		"fetchedAt": "2026-12-21T14:38:42.238Z"
+		"fetchedAt": "2026-12-22T13:42:43.775Z"
 	},
 	"festim": {
 		"stars": 140,
@@ -85,7 +85,7 @@
 		"avatarUrl": "https://github.com/festim-dev.png?size=128",
 		"lastRelease": "2026-11-10T20:45:29Z",
 		"releaseVersion": "v2.2",
-		"fetchedAt": "2026-12-21T14:38:42.781Z"
+		"fetchedAt": "2026-12-22T13:42:44.286Z"
 	},
 	"heavi": {
 		"stars": 38,
@@ -96,40 +96,40 @@
 		"avatarUrl": "https://github.com/FennisRobert.png?size=128",
 		"lastRelease": "2025-12-23T16:25:27Z",
 		"releaseVersion": "v0.7.9",
-		"fetchedAt": "2026-12-21T14:38:43.464Z"
+		"fetchedAt": "2026-12-22T13:42:45.095Z"
 	},
 	"jupedsim": {
 		"stars": 106,
-		"forks": 51,
+		"forks": 50,
 		"lastUpdate": "2026-12-21T08:45:38Z",
 		"description": "Open source pedestrian dynamics simulator",
 		"license": "NOASSERTION",
 		"avatarUrl": "https://github.com/PedestrianDynamics.png?size=128",
 		"lastRelease": "2026-12-07T11:29:16Z",
 		"releaseVersion": "v1.4.3",
-		"fetchedAt": "2026-12-21T14:38:43.831Z"
+		"fetchedAt": "2026-12-22T13:42:45.520Z"
 	},
 	"lcapy": {
 		"stars": 305,
-		"forks": 58,
+		"forks": 59,
 		"lastUpdate": "2026-12-18T23:22:27Z",
 		"description": "Lcapy is a Python package for symbolic linear circuit analysis and signal processing.  It uses SymPy for symbolic mathematics.",
 		"license": "LGPL-2.1",
 		"avatarUrl": "https://github.com/mph-.png?size=128",
 		"lastRelease": null,
 		"releaseVersion": null,
-		"fetchedAt": "2026-12-21T14:38:44.296Z"
+		"fetchedAt": "2026-12-22T13:42:45.978Z"
 	},
 	"mesa": {
-		"stars": 4026,
-		"forks": 1510,
-		"lastUpdate": "2026-12-21T13:16:02Z",
+		"stars": 4027,
+		"forks": 1523,
+		"lastUpdate": "2026-12-22T13:09:39Z",
 		"description": "Mesa is an open-source Python library for agent-based modeling, ideal for simulating complex systems and exploring emergent behaviors.",
 		"license": "Apache-2.0",
 		"avatarUrl": "https://github.com/mesa.png?size=128",
-		"lastRelease": "2026-11-26T08:46:26Z",
-		"releaseVersion": "v3.5.4",
-		"fetchedAt": "2026-12-21T14:38:44.678Z"
+		"lastRelease": "2026-12-21T19:14:30Z",
+		"releaseVersion": "v3.5.5",
+		"fetchedAt": "2026-12-22T13:42:46.415Z"
 	},
 	"mujoco-scene-editor": {
 		"stars": 26,
@@ -140,29 +140,29 @@
 		"avatarUrl": "https://github.com/markusgrotz.png?size=128",
 		"lastRelease": "2026-03-31T20:55:08Z",
 		"releaseVersion": "v0.1.3",
-		"fetchedAt": "2026-12-21T14:38:45.074Z"
+		"fetchedAt": "2026-12-22T13:42:46.781Z"
 	},
 	"openmc": {
-		"stars": 1166,
-		"forks": 714,
+		"stars": 1169,
+		"forks": 717,
 		"lastUpdate": "2026-12-19T15:28:49Z",
 		"description": "OpenMC Monte Carlo Code",
 		"license": "NOASSERTION",
 		"avatarUrl": "https://github.com/openmc-dev.png?size=128",
 		"lastRelease": "2026-08-05T22:07:31Z",
 		"releaseVersion": "v0.16.0",
-		"fetchedAt": "2026-12-21T14:38:45.905Z"
+		"fetchedAt": "2026-12-22T13:42:47.602Z"
 	},
 	"pathsim": {
 		"stars": 527,
-		"forks": 63,
+		"forks": 62,
 		"lastUpdate": "2026-12-21T13:55:07Z",
 		"description": "A Python native dynamical system simulation framework in the block diagram paradigm.",
 		"license": "MIT",
 		"avatarUrl": "https://github.com/pathsim.png?size=128",
 		"lastRelease": "2026-12-11T20:31:50Z",
 		"releaseVersion": "v0.34.0",
-		"fetchedAt": "2026-12-21T14:38:46.313Z"
+		"fetchedAt": "2026-12-22T13:42:48.041Z"
 	},
 	"pyharm": {
 		"stars": 7,
@@ -173,7 +173,7 @@
 		"avatarUrl": "https://gitlab.com/uploads/-/system/project/avatar/62382008/pyHarm_inline_icon.png?v=1793348117",
 		"lastRelease": null,
 		"releaseVersion": null,
-		"fetchedAt": "2026-12-21T14:38:48.181Z"
+		"fetchedAt": "2026-12-22T13:42:50.154Z"
 	},
 	"pymunk": {
 		"stars": 1089,
@@ -184,18 +184,18 @@
 		"avatarUrl": "https://github.com/viblo.png?size=128",
 		"lastRelease": "2026-11-24T20:36:02Z",
 		"releaseVersion": "7.4.0",
-		"fetchedAt": "2026-12-21T14:38:48.826Z"
+		"fetchedAt": "2026-12-22T13:42:50.612Z"
 	},
 	"pypsa": {
-		"stars": 2295,
-		"forks": 759,
-		"lastUpdate": "2026-12-21T12:49:42Z",
+		"stars": 2296,
+		"forks": 761,
+		"lastUpdate": "2026-12-22T11:47:02Z",
 		"description": "PyPSA: Python for Power System Analysis",
 		"license": "MIT",
 		"avatarUrl": "https://github.com/PyPSA.png?size=128",
 		"lastRelease": "2026-10-09T12:28:26Z",
 		"releaseVersion": "v1.4.0",
-		"fetchedAt": "2026-12-21T14:38:49.430Z"
+		"fetchedAt": "2026-12-22T13:42:51.025Z"
 	},
 	"pysd": {
 		"stars": 469,
@@ -206,7 +206,7 @@
 		"avatarUrl": "https://github.com/SDXorg.png?size=128",
 		"lastRelease": "2026-12-02T11:38:37Z",
 		"releaseVersion": "v3.15.0",
-		"fetchedAt": "2026-12-21T14:38:50.127Z"
+		"fetchedAt": "2026-12-22T13:42:51.443Z"
 	},
 	"quatorch": {
 		"stars": 14,
@@ -217,7 +217,7 @@
 		"avatarUrl": "https://github.com/egidioln.png?size=128",
 		"lastRelease": "2026-04-19T10:35:52Z",
 		"releaseVersion": "v0.3.0",
-		"fetchedAt": "2026-12-21T14:38:50.504Z"
+		"fetchedAt": "2026-12-22T13:42:51.815Z"
 	},
 	"salabim": {
 		"stars": 415,
@@ -227,51 +227,51 @@
 		"avatarUrl": "https://github.com/salabim.png?size=128",
 		"lastRelease": "2026-02-12T06:20:42Z",
 		"releaseVersion": "26.0.1",
-		"fetchedAt": "2026-12-21T14:38:51.687Z"
+		"fetchedAt": "2026-12-22T13:42:53.138Z"
 	},
 	"scikit-fem": {
-		"stars": 693,
+		"stars": 694,
 		"forks": 118,
-		"lastUpdate": "2026-12-20T22:47:09Z",
+		"lastUpdate": "2026-12-22T10:01:33Z",
 		"description": "Simple finite element assemblers",
 		"license": "BSD-3-Clause",
 		"avatarUrl": "https://github.com/kinnala.png?size=128",
 		"lastRelease": "2026-06-05T20:47:45Z",
 		"releaseVersion": "12.0.2",
-		"fetchedAt": "2026-12-21T14:38:52.143Z"
+		"fetchedAt": "2026-12-22T13:42:53.562Z"
 	},
 	"scikit-rf": {
 		"stars": 985,
-		"forks": 383,
+		"forks": 387,
 		"lastUpdate": "2026-12-20T18:39:08Z",
 		"description": "RF and Microwave Engineering Scikit ",
 		"license": "BSD-3-Clause",
 		"avatarUrl": "https://github.com/scikit-rf.png?size=128",
 		"lastRelease": "2026-12-01T22:11:22Z",
 		"releaseVersion": "v2.3.0",
-		"fetchedAt": "2026-12-21T14:38:52.506Z"
+		"fetchedAt": "2026-12-22T13:42:53.966Z"
 	},
 	"sfepy": {
 		"stars": 855,
 		"forks": 202,
-		"lastUpdate": "2026-12-21T10:19:25Z",
+		"lastUpdate": "2026-12-21T22:10:47Z",
 		"description": "Main SfePy repository",
 		"license": "BSD-3-Clause",
 		"avatarUrl": "https://github.com/sfepy.png?size=128",
 		"lastRelease": null,
 		"releaseVersion": null,
-		"fetchedAt": "2026-12-21T14:38:52.874Z"
+		"fetchedAt": "2026-12-22T13:42:54.358Z"
 	},
 	"thermal-engineering-systems-in-python-tespy": {
 		"stars": 448,
 		"forks": 157,
-		"lastUpdate": "2026-12-20T14:05:51Z",
+		"lastUpdate": "2026-12-22T12:58:49Z",
 		"description": "Thermal Engineering Systems in Python (TESPy). This package provides a powerful simulation toolkit for thermodynamic modeling of thermal engineering plants such as power plants, heat pumps or refrigeration machines.",
 		"license": "MIT",
 		"avatarUrl": "https://github.com/oemof.png?size=128",
-		"lastRelease": "2026-12-20T10:33:17Z",
-		"releaseVersion": "v0.12.3",
-		"fetchedAt": "2026-12-21T14:38:53.222Z"
+		"lastRelease": "2026-12-22T12:56:08Z",
+		"releaseVersion": "v0.12.4",
+		"fetchedAt": "2026-12-22T13:42:54.814Z"
 	},
 	"pybuildingenergy": {
 		"stars": 76,
@@ -282,7 +282,7 @@
 		"avatarUrl": "https://github.com/EURAC-EEBgroup.png?size=128",
 		"lastRelease": "2026-12-15T16:27:21Z",
 		"releaseVersion": "2.5.0",
-		"fetchedAt": "2026-12-21T14:38:47.023Z"
+		"fetchedAt": "2026-12-22T13:42:48.906Z"
 	},
 	"raytrax": {
 		"stars": 28,
@@ -293,7 +293,7 @@
 		"avatarUrl": "https://github.com/proximafusion.png?size=128",
 		"lastRelease": "2026-12-16T15:55:20Z",
 		"releaseVersion": "v1.0.0",
-		"fetchedAt": "2026-12-21T14:38:51.276Z"
+		"fetchedAt": "2026-12-22T13:42:52.696Z"
 	},
 	"pydiffsol": {
 		"stars": 11,
@@ -304,7 +304,7 @@
 		"avatarUrl": "https://github.com/alexallmont.png?size=128",
 		"lastRelease": "2026-07-27T15:04:41Z",
 		"releaseVersion": "v0.6.2",
-		"fetchedAt": "2026-12-21T14:38:47.840Z"
+		"fetchedAt": "2026-12-22T13:42:49.750Z"
 	},
 	"rapidfem": {
 		"stars": 37,
@@ -315,29 +315,29 @@
 		"avatarUrl": "https://github.com/milanofthe.png?size=128",
 		"lastRelease": "2026-10-05T14:29:25Z",
 		"releaseVersion": "v0.24.0",
-		"fetchedAt": "2026-12-21T14:38:50.871Z"
+		"fetchedAt": "2026-12-22T13:42:52.257Z"
 	},
 	"ase": {
 		"stars": 517,
-		"forks": 1039,
-		"lastUpdate": "2026-12-21T14:12:22.684Z",
+		"forks": 1036,
+		"lastUpdate": "2026-12-22T11:13:39.684Z",
 		"description": "[Atomic Simulation Environment](https://ase-lib.org): A Python library for working with atoms",
 		"license": "GNU General Public License v2.0 or later",
-		"avatarUrl": "https://gitlab.com/uploads/-/system/project/avatar/470007/ase256.png?v=1797862342",
+		"avatarUrl": "https://gitlab.com/uploads/-/system/project/avatar/470007/ase256.png?v=1797938019",
 		"lastRelease": null,
 		"releaseVersion": null,
-		"fetchedAt": "2026-12-21T14:38:39.039Z"
+		"fetchedAt": "2026-12-22T13:42:40.408Z"
 	},
 	"gemseo": {
 		"stars": 37,
-		"forks": 136,
-		"lastUpdate": "2026-12-21T13:29:14.427Z",
+		"forks": 132,
+		"lastUpdate": "2026-12-22T12:55:35.556Z",
 		"description": "Generic Engine for Multi-disciplinary Scenarios, Exploration and Optimization.",
 		"license": "LICENSE",
-		"avatarUrl": "https://gitlab.com/uploads/-/system/project/avatar/25527353/icon.png?v=1797859754",
+		"avatarUrl": "https://gitlab.com/uploads/-/system/project/avatar/25527353/icon.png?v=1797944135",
 		"lastRelease": null,
 		"releaseVersion": null,
-		"fetchedAt": "2026-12-21T14:38:43.048Z"
+		"fetchedAt": "2026-12-22T13:42:44.602Z"
 	},
 	"nucleide": {
 		"stars": 5,
@@ -348,7 +348,7 @@
 		"avatarUrl": "https://github.com/nukehub-dev.png?size=128",
 		"lastRelease": "2026-11-23T15:41:40Z",
 		"releaseVersion": "v0.20.0",
-		"fetchedAt": "2026-12-21T14:38:45.491Z"
+		"fetchedAt": "2026-12-22T13:42:47.172Z"
 	},
 	"care": {
 		"stars": 105,
@@ -359,50 +359,50 @@
 		"avatarUrl": "https://github.com/LopezGroup-ICIQ.png?size=128",
 		"lastRelease": null,
 		"releaseVersion": null,
-		"fetchedAt": "2026-12-21T14:38:41.087Z"
+		"fetchedAt": "2026-12-22T13:42:42.476Z"
 	},
 	"batchplan": {
 		"stars": 27,
 		"forks": 3,
-		"lastUpdate": "2026-12-15T15:52:26Z",
+		"lastUpdate": "2026-12-22T07:27:30Z",
 		"description": "Batched collision-aware IK and trajectory optimization on any GPU (wgpu: Vulkan/Metal/DX12), with a matching CPU backend",
 		"license": "Apache-2.0",
 		"avatarUrl": "https://github.com/natsuku-lab.png?size=128",
 		"lastRelease": "2026-12-14T22:48:38Z",
 		"releaseVersion": "v0.20.3",
-		"fetchedAt": "2026-12-21T14:38:39.872Z"
+		"fetchedAt": "2026-12-22T13:42:41.233Z"
 	},
 	"agentfem": {
 		"stars": 56,
 		"forks": 4,
-		"lastUpdate": "2026-12-21T14:03:28Z",
+		"lastUpdate": "2026-12-22T11:42:13Z",
 		"description": "AI-native open-source finite-element platform connecting engineering, computation, data, and AI.",
 		"license": "Apache-2.0",
 		"avatarUrl": "https://github.com/haoming-luo.png?size=128",
 		"lastRelease": "2026-12-21T04:27:52Z",
 		"releaseVersion": "v0.5.6",
-		"fetchedAt": "2026-12-21T14:38:38.289Z"
+		"fetchedAt": "2026-12-22T13:42:39.599Z"
 	},
 	"primvaria": {
-		"stars": 2,
+		"stars": 3,
 		"forks": 0,
-		"lastUpdate": "2026-12-21T13:00:48Z",
+		"lastUpdate": "2026-12-22T04:13:40Z",
 		"description": "Physics-ready variability for Physical AI, in OpenUSD: open-source asset generators for robot simulation (grains, cloth, cables, hardware), every instance different, tested in MuJoCo and Blender. pip install primvaria",
 		"license": "MIT",
 		"avatarUrl": "https://github.com/drscaon.png?size=128",
 		"lastRelease": null,
 		"releaseVersion": null,
-		"fetchedAt": "2026-12-21T14:38:46.689Z"
+		"fetchedAt": "2026-12-22T13:42:48.466Z"
 	},
 	"pycarm": {
 		"stars": 5,
 		"forks": 0,
-		"lastUpdate": "2026-12-18T14:38:04Z",
+		"lastUpdate": "2026-12-21T17:32:15Z",
 		"description": "Numerical model for ground thermal simulation with multiple heat exchanger configurations.",
 		"license": "MIT",
 		"avatarUrl": "https://github.com/BETALAB-team.png?size=128",
 		"lastRelease": "2026-12-18T12:34:53Z",
 		"releaseVersion": "v0.3.0",
-		"fetchedAt": "2026-12-21T14:38:47.439Z"
+		"fetchedAt": "2026-12-22T13:42:49.346Z"
 	}
 }
